@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>早坂颯太 - ファンサイト</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <section style="text-align: center; padding: 40px; background: linear-gradient(135deg, #1f1c2c, #928dab); color: white;">
+    <h1 style="font-size: 2.5em; margin-bottom: 20px;">ここに現る、俺。</h1>
+    <img src="johji.jpg" alt="主人公の俺" style="max-width: 350px; border-radius: 20px; box-shadow: 0 10px 20px rgba(0,0,0,0.6); transition: transform 0.3s ease-in-out;">
+    <p style="margin-top: 20px; font-size: 1.2em;">継続は力なり。</p>
+  </section>
+  <header>
+    <h1>♱SOTA HAYASAKA♱</h1>
+    <nav>
+      <a href="#news">ニュース</a>
+      <a href="#teams">BIG3紹介</a>
+      <a href="#contact">お問い合わせ</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>ようこそ、早坂颯太 ファンサイトへ</h2>
+    <p>俺の魅力を発信</p>
+  </section>
+
+  <section class="section" id="news">
+    <h2>最新ニュース</h2>
+    <div class="news-item" onclick="showDetail('news1')">
+      <h3>ベンチプレス 100kg達成!!</h3>
+      <p id="news1" class="detail">2025年4月、ベンチプレス100kg達成!今後は120kgを目指す模様</p>
+    </div>
+  </section>
+
+  <section class="section" id="teams">
+    <h2>BIG3紹介</h2>
+    <ul>
+      <li>BP 100kg</li>
+      <li>SQ 150kg</li>
+      <li>DL 170kg</li>
+      <li>合計 420kg</li>
+    </ul>
+  </section>
+
+    <section class="section" id="club member">
+    <h2>Fan club member紹介</h2>
+    <ul>
+      <li>【名誉会員】 星野伶奈(本物)</li>
+      <li>【名誉会員】 中島伊織(本物)</li>
+      <li>【名誉会員】 桜庭遥花(本物)</li>
+      <li>【名誉会員】 板倉可奈(本物)</li>
+      --------------------------------------
+      <li>【NO.1】 YUMA SHINDO</li>
+      <li>【No.2】 IBUKI FURUSAWA</li>
+    </ul>
+  </section>
+
+  <section class="section" id="contact">
+    <h2>お問い合わせ</h2>
+    <form>
+      <label for="email">メールアドレス：</label>
+      <input type="email" id="email" name="email" required />
+      <br />
+      <label for="message">メッセージ：</label><br />
+      <textarea id="message" name="message" rows="4" required></textarea><br />
+      <button type="submit">送信</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; SOTA HAYASAKA Fan Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
